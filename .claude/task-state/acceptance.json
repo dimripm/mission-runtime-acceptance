@@ -1,0 +1,57 @@
+{
+  "mission_runtime": 1,
+  "revision": 0,
+  "task_id": "acceptance",
+  "mission": "Synthetic GitHub writer-fence acceptance",
+  "intended_destination": null,
+  "classification": "C-CORE/YELLOW",
+  "lane": "yellow",
+  "created": "2026-12-09",
+  "scope_in": [],
+  "scope_out": [],
+  "lifecycle": {
+    "state": "QUEUED",
+    "phase": "intake",
+    "operation": "not started",
+    "heartbeat_at": null,
+    "progress_at": "2026-12-09T00:50:33.725Z",
+    "next_expected_at": null,
+    "next_action": "acquire ownership and start mission",
+    "blocker": null,
+    "retry": {
+      "count": 0,
+      "max": 2
+    },
+    "owner": null
+  },
+  "worktree": null,
+  "branch": "mission/acceptance",
+  "work_items": [
+    {
+      "id": "source-proof",
+      "state": "QUEUED",
+      "depends_on": [],
+      "next_action": "Integrate fixture pull request 1 through the protected broker",
+      "retry": {
+        "count": 0,
+        "max": 1
+      },
+      "evidence": [],
+      "execution_scope": "source"
+    }
+  ],
+  "children": [],
+  "evidence": [],
+  "events": [
+    {
+      "at": "2026-12-09T00:50:33.725Z",
+      "kind": "MISSION_CREATED"
+    },
+    {
+      "at": "2026-12-09T00:50:33.726Z",
+      "kind": "WORK_ITEM_CREATED",
+      "work_item_id": "source-proof"
+    }
+  ],
+  "final_status": "NOT_TESTED"
+}
